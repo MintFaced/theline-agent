@@ -4,12 +4,12 @@
 
 ## Start
 
-1. **Connect it, once.** Add `https://www.theline.wtf/mcp` to your AI as a custom connector. There's no sign-in. [Steps for Claude, ChatGPT and others](https://www.theline.wtf/agent).
-2. **Start a new chat and paste this:**
+1. **Connect.** [Add The Line to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=The%20Line&connectorUrl=https%3A%2F%2Fwww.theline.wtf%2Fmcp). Using ChatGPT, Claude Code or something else? [Other ways](https://www.theline.wtf/agent#connect).
+2. **Ask.** Paste this into a new chat, with your own budget and taste:
 
-> Use The Line connector. If you don't have it, tell me first, then read github.com/MintFaced/theline-agent and follow its AGENTS.md. I want to collect art from The Line. My budget is 2 ETH and I like quiet landscapes and glitch. Shortlist ten works for sale now. For each, give me the price, the link, and why it fits. Don't buy anything.
+> Use The Line. My budget is 2 ETH and I like photography and glitch. Shortlist ten works for sale now. For each, give me the price, the link, and why it fits. Don't buy anything.
 
-Without step 1, your AI can read this repo and suggest art, but it can't see prices.
+If your AI can't connect but can read GitHub, start the prompt with "Read github.com/MintFaced/theline-agent and follow its AGENTS.md." It can suggest art, but it won't have prices.
 
 ## What's here
 
