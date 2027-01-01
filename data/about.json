@@ -1,0 +1,23 @@
+{
+ "made_at": "2027-01-01T02:38:01.397Z",
+ "artists": 794,
+ "works": 66820,
+ "stories": 241,
+ "files": [
+  "artists.jsonl",
+  "collections.jsonl",
+  "stories.jsonl",
+  "works/0000.jsonl",
+  "works/0100.jsonl",
+  "works/0200.jsonl",
+  "works/0300.jsonl",
+  "works/0400.jsonl",
+  "works/0500.jsonl",
+  "works/0600.jsonl",
+  "works/0700.jsonl",
+  "works/0800.jsonl",
+  "works/0900.jsonl"
+ ],
+ "prices": "Not here. Ask https://www.theline.wtf/mcp",
+ "site": "https://www.theline.wtf"
+}
