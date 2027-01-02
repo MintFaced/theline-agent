@@ -1202,7 +1202,7 @@
 {"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-2","title":"Survive and thrive","artist":"alfredo-kjv","line":418,"year":2022,"edition":false}
 {"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-3","title":"Perseverance","artist":"alfredo-kjv","line":418,"year":2022,"edition":false}
 {"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-4","title":"Dreamer","artist":"alfredo-kjv","line":418,"year":2022,"edition":false}
-{"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-45","title":"Serendipity","artist":"alfredo-kjv","line":418,"year":null,"edition":false}
+{"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-45","title":"Serendipity","artist":"alfredo-kjv","line":418,"year":2022,"edition":false}
 {"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-47","title":"Sands of the Cosmos","artist":"alfredo-kjv","line":418,"year":2022,"edition":false}
 {"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-76","title":"Eclipsed Moon #69/69","artist":"alfredo-kjv","line":418,"year":2023,"edition":false}
 {"id":"0x8d6c564af16da1e13f8d3297dbd9f202289ffd7d-77","title":"Imala After noon: A Rainbow's Tale","artist":"alfredo-kjv","line":418,"year":2023,"edition":false}
@@ -3828,7 +3828,7 @@
 {"id":"0x1dd192b49bd8c6c342f968c0e10c0ffce2d95de2-7","title":"SandyShores","artist":"vaarin-thakral","line":451,"year":null,"edition":false}
 {"id":"0x1dd192b49bd8c6c342f968c0e10c0ffce2d95de2-8","title":"Splendor","artist":"vaarin-thakral","line":451,"year":null,"edition":false}
 {"id":"0x1dd192b49bd8c6c342f968c0e10c0ffce2d95de2-9","title":"Sentinel","artist":"vaarin-thakral","line":451,"year":null,"edition":false}
-{"id":"0x1e16566c94ac5d224607c39ec748117f9fb0447a-5","title":"Shades","artist":"vaarin-thakral","line":451,"year":null,"edition":null}
+{"id":"0x1e16566c94ac5d224607c39ec748117f9fb0447a-5","title":"Shades","artist":"vaarin-thakral","line":451,"year":2023,"edition":null}
 {"id":"0x695ee466f3a2461dfea2360e3f19d7ebde71b999-1","title":"Soon Edition","artist":"vaarin-thakral","line":451,"year":2022,"edition":true}
 {"id":"0x7f30d4910e51496e02ff7eb740bfc8317010a189-1","title":"Nine AM","artist":"vaarin-thakral","line":451,"year":null,"edition":false}
 {"id":"0x7f30d4910e51496e02ff7eb740bfc8317010a189-2","title":"On My Way","artist":"vaarin-thakral","line":451,"year":null,"edition":false}
@@ -4995,11 +4995,11 @@
 {"id":"0x1ad053f6d0fc74f83373b1da065a26502fa0b4a7-2","title":"The Door","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
 {"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-16","title":"American Sleep #13/13","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
 {"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-31","title":"Smoke Banshee #15/42","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
-{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-32","title":"The Way","artist":"mad-yak-k","line":467,"year":null,"edition":false}
-{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-33","title":"Easy Breeze","artist":"mad-yak-k","line":467,"year":null,"edition":false}
-{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-34","title":"Effigy (of a Former Self)","artist":"mad-yak-k","line":467,"year":null,"edition":false}
+{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-32","title":"The Way","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
+{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-33","title":"Easy Breeze","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
+{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-34","title":"Effigy (of a Former Self)","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
 {"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-43","title":"Orange Tide #9/9","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
-{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-6","title":"American Sleep #3/13","artist":"mad-yak-k","line":467,"year":null,"edition":false}
+{"id":"0x2bbb245b1bddf9d9ced33a42386e10df25f0a1e8-6","title":"American Sleep #3/13","artist":"mad-yak-k","line":467,"year":2023,"edition":false}
 {"id":"0x495f947276749ce646f68ac8c248420045cb7b5e-33115483237176728772779914612787055334235025306049245006298351481422962753537","title":"Construction Punk #303","artist":"mad-yak-k","line":467,"year":null,"edition":true}
 {"id":"0x495f947276749ce646f68ac8c248420045cb7b5e-33115483237176728772779914612787055334235025306049245006298351492418079031297","title":"Construction Punk #304","artist":"mad-yak-k","line":467,"year":null,"edition":true}
 {"id":"0x495f947276749ce646f68ac8c248420045cb7b5e-33115483237176728772779914612787055334235025306049245006298351493517590659073","title":"Construction Punk #305","artist":"mad-yak-k","line":467,"year":null,"edition":true}
@@ -7159,8 +7159,8 @@
 {"id":"0x564854fe58a65ad27457e4cf5f929b1dc89b7bbc-3","title":"Where the moon rises","artist":"linda-kristiansen","line":491,"year":null,"edition":false}
 {"id":"0x564854fe58a65ad27457e4cf5f929b1dc89b7bbc-5","title":"Restriction 1","artist":"linda-kristiansen","line":491,"year":2022,"edition":false}
 {"id":"0x564854fe58a65ad27457e4cf5f929b1dc89b7bbc-6","title":"Flowergirl #1","artist":"linda-kristiansen","line":491,"year":2022,"edition":false}
-{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1115973","title":"Not all peaches and cream","artist":"linda-kristiansen","line":491,"year":null,"edition":null}
-{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1120834","title":"In the eye of the beholder","artist":"linda-kristiansen","line":491,"year":null,"edition":null}
+{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1115973","title":"Not all peaches and cream","artist":"linda-kristiansen","line":491,"year":2021,"edition":null}
+{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1120834","title":"In the eye of the beholder","artist":"linda-kristiansen","line":491,"year":2021,"edition":null}
 {"id":"0x9346e0c8cf16fef919922921933a20337e265a82-1","title":"Autumn inspiration","artist":"linda-kristiansen","line":491,"year":null,"edition":true}
 {"id":"0x9346e0c8cf16fef919922921933a20337e265a82-2","title":"Keeping faith","artist":"linda-kristiansen","line":491,"year":2022,"edition":true}
 {"id":"0x9b589dafc4787aa16e53110811a5a98305455d9e-0","title":"Stories told","artist":"linda-kristiansen","line":491,"year":null,"edition":false}

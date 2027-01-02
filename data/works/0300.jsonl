@@ -333,8 +333,8 @@
 {"id":"0x495f947276749ce646f68ac8c248420045cb7b5e-49076012519623618858335229612794773948719843635008695051252379848049191550977","title":"we live in a society #1","artist":"matty-furious","line":303,"year":null,"edition":true}
 {"id":"0x6023da5c4ed130e73cd816ec931b562db2c346bb-4594","title":"GD #4594","artist":"matty-furious","line":303,"year":null,"edition":null}
 {"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1013944","title":"Part Misguided","artist":"matty-furious","line":303,"year":null,"edition":null}
-{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1101262","title":"Umbrellaz","artist":"matty-furious","line":303,"year":null,"edition":null}
-{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1156405","title":"Scanna","artist":"matty-furious","line":303,"year":null,"edition":null}
+{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1101262","title":"Umbrellaz","artist":"matty-furious","line":303,"year":2021,"edition":null}
+{"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-1156405","title":"Scanna","artist":"matty-furious","line":303,"year":2021,"edition":null}
 {"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-281474","title":"War and Peace","artist":"matty-furious","line":303,"year":null,"edition":null}
 {"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-913109","title":"Spiralz","artist":"matty-furious","line":303,"year":null,"edition":null}
 {"id":"0x60f80121c31a0d46b5279700f9df786054aa5ee5-94389","title":"WaVeZ","artist":"matty-furious","line":303,"year":null,"edition":null}
@@ -347,7 +347,7 @@
 {"id":"0xaadc2d4261199ce24a4b0a57370c4fcf43bb60aa-7164","title":"For his sins","artist":"matty-furious","line":303,"year":null,"edition":null}
 {"id":"0xabb3738f04dc2ec20f4ae4462c3d069d02ae045b-5132000","title":"CPSL_NEPTUNE_3.0mg","artist":"matty-furious","line":303,"year":null,"edition":null}
 {"id":"0xabb3738f04dc2ec20f4ae4462c3d069d02ae045b-5283000","title":"CPSL_Oxiracetam_1.2mg","artist":"matty-furious","line":303,"year":null,"edition":null}
-{"id":"0xb66a603f4cfe17e3d27b87a8bfcad319856518b8-23004322737388964660282731857731652643653720494250181696935351121262187380737","title":"MULTI-OS","artist":"matty-furious","line":303,"year":null,"edition":null}
+{"id":"0xb66a603f4cfe17e3d27b87a8bfcad319856518b8-23004322737388964660282731857731652643653720494250181696935351121262187380737","title":"MULTI-OS","artist":"matty-furious","line":303,"year":2021,"edition":null}
 {"id":"0xb932a70a57673d89f4acffbe830e8ed7f75fb9e0-11102","title":"Vegas","artist":"matty-furious","line":303,"year":null,"edition":null}
 {"id":"0xb932a70a57673d89f4acffbe830e8ed7f75fb9e0-11136","title":"Butterfliez2000","artist":"matty-furious","line":303,"year":null,"edition":null}
 {"id":"0xb932a70a57673d89f4acffbe830e8ed7f75fb9e0-11236","title":"Smiley2000","artist":"matty-furious","line":303,"year":null,"edition":null}
@@ -836,7 +836,7 @@
 {"id":"0x70be4e3761188d0a8c525e54bb81c4ea97712de4-662","title":"Moonshot #662","artist":"ivaavi-music","line":308,"year":null,"edition":null}
 {"id":"0x72263a0423867373abc83e71b9b551582d4ffefe-640","title":"Karuti #640","artist":"ivaavi-music","line":308,"year":null,"edition":null}
 {"id":"0x72263a0423867373abc83e71b9b551582d4ffefe-641","title":"Karuti #641","artist":"ivaavi-music","line":308,"year":null,"edition":null}
-{"id":"0x7b5ccc13ffacf2bc8204be1359a3eea3cae4dce4-1","title":"Light Geodetic Moment","artist":"ivaavi-music","line":308,"year":null,"edition":true}
+{"id":"0x7b5ccc13ffacf2bc8204be1359a3eea3cae4dce4-1","title":"Light Geodetic Moment","artist":"ivaavi-music","line":308,"year":2022,"edition":true}
 {"id":"0x8de0d918d90f7a0cb14717bd3554138e6e02ae1e-16","title":"Previa x Crater Lake 16","artist":"ivaavi-music","line":308,"year":null,"edition":null}
 {"id":"0x94e816f5acd7a3754fa5515bcc5aacc6a2a71d28-169","title":"CIRKILL #169","artist":"ivaavi-music","line":308,"year":null,"edition":null}
 {"id":"0x9664b6de68ab4ddd9f247a2def219fdfad2938a7-6","title":"The Last Paladin #6","artist":"ivaavi-music","line":308,"year":null,"edition":null}
@@ -1023,11 +1023,11 @@
 {"id":"0xb5fb0184a22ce644139bf9b888f72a1e1f85c884-5","title":"Dragon","artist":"g3rm","line":314,"year":null,"edition":null}
 {"id":"0x08f6ea775bcae4ebb86bfcbc5d82fd8057621bd9-1","title":"Where It Waits","artist":"mysterio-vision","line":315,"year":2025,"edition":false}
 {"id":"0x08f6ea775bcae4ebb86bfcbc5d82fd8057621bd9-2","title":"The Oldest House","artist":"mysterio-vision","line":315,"year":2026,"edition":false}
-{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-1","title":"The Missing Piece_01","artist":"mysterio-vision","line":315,"year":null,"edition":null}
-{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-2","title":"The Missing Piece_02","artist":"mysterio-vision","line":315,"year":null,"edition":null}
-{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-3","title":"The Missing Piece_03","artist":"mysterio-vision","line":315,"year":null,"edition":null}
-{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-4","title":"The Missing Piece_04","artist":"mysterio-vision","line":315,"year":null,"edition":null}
-{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-5","title":"The Missing Piece_05","artist":"mysterio-vision","line":315,"year":null,"edition":null}
+{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-1","title":"The Missing Piece_01","artist":"mysterio-vision","line":315,"year":2022,"edition":null}
+{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-2","title":"The Missing Piece_02","artist":"mysterio-vision","line":315,"year":2022,"edition":null}
+{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-3","title":"The Missing Piece_03","artist":"mysterio-vision","line":315,"year":2022,"edition":null}
+{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-4","title":"The Missing Piece_04","artist":"mysterio-vision","line":315,"year":2022,"edition":null}
+{"id":"0x14366497eb259935e2bdc17e17c347b12a45b442-5","title":"The Missing Piece_05","artist":"mysterio-vision","line":315,"year":2022,"edition":null}
 {"id":"0x2f0ce341d9a85ec7cbabb50d7afe0df3abf5baaa-2","title":"Vintage Vision","artist":"mysterio-vision","line":315,"year":2023,"edition":false}
 {"id":"0x2f0ce341d9a85ec7cbabb50d7afe0df3abf5baaa-4","title":"Future Nostalgia","artist":"mysterio-vision","line":315,"year":2023,"edition":false}
 {"id":"0x2f0ce341d9a85ec7cbabb50d7afe0df3abf5baaa-6","title":"Rolling Rouge","artist":"mysterio-vision","line":315,"year":2023,"edition":false}
@@ -1049,7 +1049,7 @@
 {"id":"0x65bba69f243edfabe9c40324c3ec5c3ffc76d058-11","title":"Imperial street","artist":"mysterio-vision","line":315,"year":2024,"edition":true}
 {"id":"0x65bba69f243edfabe9c40324c3ec5c3ffc76d058-14","title":"Beast I","artist":"mysterio-vision","line":315,"year":2026,"edition":true}
 {"id":"0x65bba69f243edfabe9c40324c3ec5c3ffc76d058-16","title":"Beast III","artist":"mysterio-vision","line":315,"year":2026,"edition":true}
-{"id":"0x65bba69f243edfabe9c40324c3ec5c3ffc76d058-2","title":"Outcast","artist":"mysterio-vision","line":315,"year":null,"edition":true}
+{"id":"0x65bba69f243edfabe9c40324c3ec5c3ffc76d058-2","title":"Outcast","artist":"mysterio-vision","line":315,"year":2022,"edition":true}
 {"id":"0x65bba69f243edfabe9c40324c3ec5c3ffc76d058-4","title":"Porthole","artist":"mysterio-vision","line":315,"year":2022,"edition":true}
 {"id":"0x74ff3a4e5548406c9093ed55f835acb79a840396-2","title":"Window 1/4","artist":"mysterio-vision","line":315,"year":2026,"edition":true}
 {"id":"0x74ff3a4e5548406c9093ed55f835acb79a840396-5","title":"Window 4/4","artist":"mysterio-vision","line":315,"year":2026,"edition":true}
@@ -1068,8 +1068,8 @@
 {"id":"0xe8bdec5c1f24490b054db51f5f16ab32af50f8bb-4","title":"All Time High in the city","artist":"mysterio-vision","line":315,"year":2024,"edition":false}
 {"id":"0xe8bdec5c1f24490b054db51f5f16ab32af50f8bb-6","title":"DISCONNECT","artist":"mysterio-vision","line":315,"year":2024,"edition":false}
 {"id":"0xe8bdec5c1f24490b054db51f5f16ab32af50f8bb-8","title":"You can't breathe money","artist":"mysterio-vision","line":315,"year":2024,"edition":false}
-{"id":"0xf2b9a6f07d41c12f5e4265f8e90c2e271fde5ade-3","title":"Rendezvous","artist":"mysterio-vision","line":315,"year":null,"edition":null}
-{"id":"0xf2b9a6f07d41c12f5e4265f8e90c2e271fde5ade-6","title":"Purgatorium","artist":"mysterio-vision","line":315,"year":null,"edition":null}
+{"id":"0xf2b9a6f07d41c12f5e4265f8e90c2e271fde5ade-3","title":"Rendezvous","artist":"mysterio-vision","line":315,"year":2022,"edition":null}
+{"id":"0xf2b9a6f07d41c12f5e4265f8e90c2e271fde5ade-6","title":"Purgatorium","artist":"mysterio-vision","line":315,"year":2022,"edition":null}
 {"id":"0x18bd004e13258f569cedfbb537ba329e4730ee67-206","title":"Roads and Rivers #32","artist":"mint-face","line":316,"year":2022,"edition":null}
 {"id":"0x36efbe5bfdd000a9149779f1c3f3adfba469b2ee-101","title":"Line Guardian #1000","artist":"mint-face","line":316,"year":2023,"edition":false}
 {"id":"0x36efbe5bfdd000a9149779f1c3f3adfba469b2ee-23","title":"Line Guardian #220","artist":"mint-face","line":316,"year":2023,"edition":false}
@@ -1118,11 +1118,11 @@
 {"id":"0x495f947276749ce646f68ac8c248420045cb7b5e-100151078309057675366159992497543003968848618159963270405575559758155140300801","title":"Nuke Juice I","artist":"mint-face","line":316,"year":null,"edition":true}
 {"id":"0x495f947276749ce646f68ac8c248420045cb7b5e-100151078309057675366159992497543003968848618159963270405575559765851721695233","title":"Backwards Ben","artist":"mint-face","line":316,"year":null,"edition":true}
 {"id":"0x495f947276749ce646f68ac8c248420045cb7b5e-100151078309057675366159992497543003968848618159963270405575559824125837967361","title":"MintFace white","artist":"mint-face","line":316,"year":null,"edition":true}
-{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-10","title":"Another Wei","artist":"mint-face","line":316,"year":null,"edition":true}
-{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-12","title":"The Long Wei","artist":"mint-face","line":316,"year":null,"edition":true}
-{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-14","title":"Up Only","artist":"mint-face","line":316,"year":null,"edition":true}
-{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-2","title":"Rivers","artist":"mint-face","line":316,"year":null,"edition":true}
-{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-6","title":"The Flow","artist":"mint-face","line":316,"year":null,"edition":true}
+{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-10","title":"Another Wei","artist":"mint-face","line":316,"year":2022,"edition":true}
+{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-12","title":"The Long Wei","artist":"mint-face","line":316,"year":2022,"edition":true}
+{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-14","title":"Up Only","artist":"mint-face","line":316,"year":2022,"edition":true}
+{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-2","title":"Rivers","artist":"mint-face","line":316,"year":2022,"edition":true}
+{"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-6","title":"The Flow","artist":"mint-face","line":316,"year":2022,"edition":true}
 {"id":"0x4a9a108760d2ef9aac1b333fbcebe3cc4bca6857-8","title":"The Wei","artist":"mint-face","line":316,"year":2022,"edition":true}
 {"id":"0x78613f36916df52ad8cda841d4c2dced15802bf4-100","title":"First Selfie #99 First Mint","artist":"mint-face","line":316,"year":2023,"edition":false}
 {"id":"0x78613f36916df52ad8cda841d4c2dced15802bf4-101","title":"Lost Wisdom","artist":"mint-face","line":316,"year":2024,"edition":false}
